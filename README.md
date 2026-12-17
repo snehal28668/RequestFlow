@@ -80,7 +80,7 @@ Deploy on a Node.js-compatible host. Because storage is in-memory, use a single 
 ![Creator Dashboard](public/screenshots/Dashboard.png)
 
 ### Create Request
-![Create Request](public/screenshots/create-request.png)
+![Create Request](public/create-request.png)
 
 ### Reviewer Dashboard
-![Reviewer Dashboard](public/screenshots/review-dashboard.png)
+![Reviewer Dashboard](public/review-dashboard.png)
